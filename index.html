@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=1c72f414-2491-4b68-99e8-6749c25b9589
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Levain Bakehouse — Sourdough &amp; Pastries in Aqaba</title>
+<meta name="description" content="A small bakery in Aqaba. Sourdough baked every morning, croissants, manakish and cakes to order. Order on WhatsApp for collection.">
+<meta property="og:title" content="Levain Bakehouse — Aqaba">
+<meta property="og:description" content="Sourdough baked every morning in Aqaba. Croissants, manakish, cakes to order.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a2c17'/%3E%3Ctext x='16' y='23' font-size='15' text-anchor='middle' fill='%23e8c9a0' font-family='Georgia'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf4e8;--paper:#fffaf1;--crust:#43280f;--rye:#6b4423;--berry:#a8432a;--soft:#7c6650;--line:#e8d9c3;--gold:#c99a4b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--crust);font-family:Karla,system-ui,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.05}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(251,244,232,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:20px}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:'Playfair Display',serif;font-size:24px;letter-spacing:.01em}
+.logo small{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
+nav{display:flex;gap:28px;font-size:14px;color:var(--soft)}
+nav a:hover{color:var(--crust)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:3px;font-size:14px;font-weight:500;transition:.25s}
+.btn-main{background:var(--crust);color:var(--cream)}
+.btn-main:hover{background:var(--berry);transform:translateY(-1px)}
+.btn-line{border:1px solid var(--crust)}
+.btn-line:hover{background:var(--crust);color:var(--cream)}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:84vh}
+.hero .copy{padding:80px 56px 80px max(5vw,calc((100vw - 1180px)/2));display:flex;flex-direction:column;justify-content:center}
+.kick{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--berry);margin-bottom:22px}
+.hero h1{font-size:clamp(42px,5.4vw,74px)}
+.hero h1 em{font-style:italic;color:var(--berry)}
+.hero p{margin:24px 0 32px;max-width:40ch;font-size:16px;line-height:1.8;color:var(--soft)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .shot{position:relative;overflow:hidden}
+.hero .shot img{width:100%;height:100%;object-fit:cover}
+.stamp{position:absolute;left:22px;top:22px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--rye)}
+.rule{display:flex;align-items:center;gap:14px;justify-content:center;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.rule span{color:var(--gold)}
+section{padding:96px 0}
+h2{font-size:clamp(34px,4.4vw,56px);margin-bottom:22px}
+h2 em{font-style:italic;color:var(--berry)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:66px;align-items:center}
+.two img{aspect-ratio:4/3.6;object-fit:cover}
+p.body{font-size:15.5px;line-height:1.9;color:var(--soft);margin-bottom:16px;max-width:52ch}
+.bake{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bake .head{display:flex;justify-content:space-between;align-items:flex-end;gap:26px;margin-bottom:44px;flex-wrap:wrap}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
+.it{display:flex;justify-content:space-between;gap:18px;padding:17px 0;border-bottom:1px dashed var(--line)}
+.it h3{font-family:Karla,sans-serif;font-weight:500;font-size:16.5px;letter-spacing:.01em}
+.it p{font-size:13px;color:var(--soft);margin-top:4px;line-height:1.6;max-width:34ch}
+.it .p{font-family:'Playfair Display',serif;font-size:19px;color:var(--berry);white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px}
+.gal img{aspect-ratio:1;object-fit:cover;transition:.6s}
+.gal img:hover{transform:scale(1.03)}
+.gal .w{grid-column:span 2;aspect-ratio:2/1}
+.order{background:var(--crust);color:var(--cream);border-radius:4px;padding:60px;display:grid;grid-template-columns:1.2fr auto;gap:34px;align-items:center}
+.order h2{color:var(--cream);margin-bottom:12px}
+.order p{color:#d9c6ae;font-size:15.5px;line-height:1.8;max-width:46ch}
+.order .btn-main{background:var(--gold);color:#2a1a06}
+.order .btn-main:hover{background:#e0b264}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}
+.info h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--berry);margin-bottom:10px}
+.info p{font-size:14.5px;line-height:1.9;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:12.5px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr}
+ .hero .copy{padding:60px 6vw}
+ .hero .shot{min-height:48vh}
+ .two,.cols,.order,.info{grid-template-columns:1fr;gap:30px}
+ .gal{grid-template-columns:repeat(2,1fr)}
+ nav{display:none}
+ section{padding:64px 0}
+ .order{padding:32px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>Levain</b><small>Bakehouse</small></a>
+    <nav><a href="#story">Story</a><a href="#bake">Today's bake</a><a href="#gallery">Gallery</a><a href="#order">Order</a></nav>
+    <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Levain%2C%20I%27d%20like%20to%20order%20bread">Order bread</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="copy">
+    <div class="kick">Sourdough &middot; Aqaba &middot; baked at 5am</div>
+    <h1>Bread the way it <em>used to be</em>.</h1>
+    <p>Three ingredients, a starter we have kept alive since 2020, and eighteen hours of slow rising. Everything is baked the morning you buy it, and when it sells out we go home.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Levain%2C%20I%27d%20like%20to%20order%20bread">Order on WhatsApp</a>
+      <a class="btn btn-line" href="#bake">Today's bake</a>
+    </div>
+  </div>
+  <div class="shot">
+    <img src="img/hero.jpg" alt="Fresh loaves in the Levain display">
+    <div class="stamp">Open 7:00 &ndash; 14:00 &middot; until sold out</div>
+  </div>
+</section>
+
+<div class="rule"><span>&#9679;</span> Sourdough &nbsp; <span>&#9679;</span> Croissants &nbsp; <span>&#9679;</span> Manakish &nbsp; <span>&#9679;</span> Cakes to order</div>
+
+<section id="story">
+  <div class="wrap two">
+    <img class="reveal" src="img/about.jpg" alt="Bread baking in the oven">
+    <div class="reveal">
+      <div class="kick">Our story</div>
+      <h2>One oven, <em>one baker</em></h2>
+      <p class="body">Levain started in a home kitchen in 2020, selling twelve loaves a week to neighbours. The starter came from a baker in Amman and it is still the same one, fed twice a day, every day.</p>
+      <p class="body">Now we bake in a small shop on Al-Hammamat Street: forty loaves, three trays of croissants, and a few cakes for the weekend. When the shelf is empty, it is empty. That is the whole business plan.</p>
+      <a class="btn btn-line" href="https://wa.me/962790000000?text=Hello%20Levain%2C%20can%20I%20reserve%20a%20loaf%3F">Reserve a loaf</a>
+    </div>
+  </div>
+</section>
+
+<section class="bake" id="bake">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Today's bake</div><h2>On the <em>shelf</em></h2></div>
+      <p style="max-width:32ch;font-size:14px;line-height:1.8;color:var(--soft)">Prices in Jordanian dinars. Message us before 9am to reserve, or come in and see what is left.</p>
+    </div>
+    <div class="cols">
+      <div class="it"><div><h3>Country sourdough</h3><p>1kg loaf, 20% wholewheat, dark crust.</p></div><div class="p">4.0</div></div>
+      <div class="it"><div><h3>Olive &amp; rosemary</h3><p>Baked Fridays only, with Aqaba olives.</p></div><div class="p">5.0</div></div>
+      <div class="it"><div><h3>Butter croissant</h3><p>Laminated over three days, French butter.</p></div><div class="p">2.0</div></div>
+      <div class="it"><div><h3>Pain au chocolat</h3><p>Two batons of dark chocolate.</p></div><div class="p">2.25</div></div>
+      <div class="it"><div><h3>Za'atar manakish</h3><p>Baked to order, ready in ten minutes.</p></div><div class="p">1.75</div></div>
+      <div class="it"><div><h3>Cheese &amp; honey loaf</h3><p>Weekend special, sells out by ten.</p></div><div class="p">5.5</div></div>
+      <div class="it"><div><h3>Baguette</h3><p>Straight out of the oven at 7:30.</p></div><div class="p">2.5</div></div>
+      <div class="it"><div><h3>Celebration cake</h3><p>Made to order, 48 hours' notice.</p></div><div class="p">from 35</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="kick">From the bakery</div>
+    <h2>Fresh out of <em>the oven</em></h2>
+    <div class="gal">
+      <img class="w reveal" src="img/g1.jpg" alt="Bread basket">
+      <img class="reveal" src="img/g2.jpg" alt="Tray of pastries">
+      <img class="reveal" src="img/g3.jpg" alt="Pastry with strawberries">
+      <img class="reveal" src="img/g4.jpg" alt="Pastries on marble">
+      <img class="reveal" src="img/g5.jpg" alt="Dusting flour over bread">
+      <img class="reveal" src="img/g6.jpg" alt="Baguette in a paper bag">
+    </div>
+  </div>
+</section>
+
+<section id="order" style="padding-top:0">
+  <div class="wrap">
+    <div class="order reveal">
+      <div>
+        <h2>Order before 9am</h2>
+        <p>Message us what you want and when you will collect. We keep it behind the counter with your name on it. Cakes and large orders need two days.</p>
+      </div>
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hello%20Levain%2C%20I%27d%20like%20to%20order%20bread">Order on WhatsApp</a>
+    </div>
+    <div class="info">
+      <div><h4>Shop</h4><p>Al-Hammamat Street, old town<br>Aqaba 77110, Jordan</p></div>
+      <div><h4>Hours</h4><p>Every day 7:00 &ndash; 14:00<br>Or until sold out</p></div>
+      <div><h4>Contact</h4><p>+962 79 000 0000<br>bake@levain.example</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>&copy; 2026 Levain Bakehouse &middot; Aqaba</span><span>Demo website designed by Jason Sami &middot; placeholder details</span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="1c72f414-2491-4b68-99e8-6749c25b9589" data-app-host="app.netlify.com" data-account-tier="free"></script>
